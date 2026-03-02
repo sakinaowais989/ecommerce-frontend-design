@@ -1,0 +1,148 @@
+/* Add to your Header.css */
+
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 86px;
+  background: #fff;
+  border-bottom: 1px solid #e0e0e0;
+  z-index: 1000;
+}
+
+.header-container {
+  max-width: 1326px;
+  margin: 0 auto;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 0 20px;
+}
+
+.logo-container {
+  flex-shrink: 0;
+  text-decoration: none;
+}
+
+.logo {
+  width: 150px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Search Wrapper */
+.search-wrapper {
+  flex: 1;
+  display: flex;
+  min-width: 300px;
+}
+
+.search-group {
+  width: 100%;
+  height: 40px;
+  border: 2px solid #0D6EFD;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+}
+
+.search-input {
+  border: none;
+  font-size: 14px;
+  padding: 0 15px;
+  flex: 1;
+  outline: none;
+}
+
+.category-select {
+  width: 150px;
+  border: none;
+  border-left: 1px solid #e0e0e0;
+  background: #fff;
+  font-size: 13px;
+  padding: 0 10px;
+  cursor: pointer;
+  outline: none;
+}
+
+.search-btn {
+  width: 100px;
+  background: #0D6EFD;
+  border: none;
+  font-weight: 500;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 0 6px 6px 0;
+}
+
+.search-btn:hover {
+  background: #0b5ed7;
+}
+
+/* Icons - Link Styles */
+.icons-container {
+  display: flex;
+  gap: 25px;
+  flex-shrink: 0;
+}
+
+.icon-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  color: inherit;
+  transition: color 0.2s ease;
+}
+
+.icon-item:hover {
+  color: #0D6EFD;
+}
+
+.icon-item:hover .icon,
+.icon-item:hover .icon-label {
+  color: #0D6EFD;
+}
+
+.icon {
+  font-size: 20px;
+  color: #8B96A5;
+  margin-bottom: 2px;
+}
+
+.icon-label {
+  color: #8B96A5;
+  font-size: 12px;
+  margin-top: 2px;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .header {
+    height: auto;
+  }
+  
+  .header-container {
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 10px 15px;
+  }
+  
+  .logo-container {
+    width: 100%;
+    text-align: center;
+  }
+  
+  .search-wrapper {
+    width: 100%;
+    order: 3;
+  }
+  
+  .icons-container {
+    width: 100%;
+    justify-content: space-around;
+    order: 2;
+  }
+}

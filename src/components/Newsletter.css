@@ -1,0 +1,154 @@
+.newsletter-section {
+  text-align: center;
+  margin: 60px auto;
+  max-width: 600px;
+  padding: 40px 20px;
+  background-color: #EFF2F4;
+  border-radius: 8px;
+}
+
+.newsletter-section h2 {
+  color: #1C1C1C;
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.newsletter-section p {
+  color: #8B96A5;
+  font-size: 16px;
+  margin-bottom: 25px;
+}
+
+.newsletter-form {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.input-wrapper {
+  position: relative;
+  flex: 1;
+  min-width: 250px;
+}
+
+.email-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #B0B8C1;
+  font-size: 16px;
+}
+
+.newsletter-form input {
+  width: 100%;
+  padding: 12px 12px 12px 40px;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.newsletter-form button {
+  background: linear-gradient(135deg, #127FFF 0%, #0067FF 100%);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 24px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/* ========== MOBILE RESPONSIVE ========== */
+
+/* Tablet (992px se neeche) */
+@media (max-width: 992px) {
+  .newsletter-section {
+    margin: 50px auto;
+    padding: 35px 20px;
+    max-width: 80%;
+  }
+}
+
+/* Mobile (768px se neeche) */
+@media (max-width: 768px) {
+  .newsletter-section {
+    margin: 40px 20px;
+    padding: 30px 20px;
+    max-width: 100%;
+  }
+  
+  .newsletter-section h2 {
+    font-size: 22px;
+  }
+  
+  .newsletter-section p {
+    font-size: 15px;
+  }
+}
+
+/* Small mobile (576px se neeche) */
+@media (max-width: 576px) {
+  .newsletter-section {
+    margin: 30px 15px;
+    padding: 25px 15px;
+  }
+  
+  .newsletter-section h2 {
+    font-size: 20px;
+  }
+  
+  .newsletter-section p {
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+  
+  .newsletter-form {
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .input-wrapper {
+    width: 100%;
+    min-width: auto;
+  }
+  
+  .newsletter-form input {
+    padding: 12px 12px 12px 40px;
+  }
+  
+  .newsletter-form button {
+    width: 100%;
+    padding: 12px;
+  }
+}
+
+/* Extra small mobile (400px se neeche) */
+@media (max-width: 400px) {
+  .newsletter-section {
+    margin: 20px 10px;
+    padding: 20px 12px;
+  }
+  
+  .newsletter-section h2 {
+    font-size: 18px;
+  }
+  
+  .newsletter-section p {
+    font-size: 13px;
+  }
+  
+  .email-icon {
+    left: 10px;
+    font-size: 14px;
+  }
+  
+  .newsletter-form input {
+    padding: 10px 10px 10px 35px;
+    font-size: 13px;
+  }
+}
